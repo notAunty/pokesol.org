@@ -1,0 +1,2903 @@
+const s = [{
+    id: 132,
+    name: "Ditto",
+    type1: "Normal",
+    evolutionTier: 0,
+    baseStats: {
+        hp: 48,
+        attack: 48,
+        defense: 48,
+        speed: 48
+    },
+    rarity: "common",
+    abilities: ["Transform"]
+}, {
+    id: 1,
+    name: "Bulbasaur",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 45,
+        attack: 49,
+        defense: 49,
+        speed: 45
+    },
+    rarity: "common",
+    abilities: ["Overgrow", "Chlorophyll"],
+    evolvesTo: [2]
+}, {
+    id: 2,
+    name: "Ivysaur",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 62,
+        defense: 63,
+        speed: 60
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow", "Chlorophyll"],
+    evolvesFrom: 1,
+    evolvesTo: [3]
+}, {
+    id: 3,
+    name: "Venusaur",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 80,
+        attack: 82,
+        defense: 83,
+        speed: 80
+    },
+    rarity: "rare",
+    abilities: ["Overgrow", "Chlorophyll"],
+    evolvesFrom: 2
+}, {
+    id: 4,
+    name: "Charmander",
+    type1: "Fire",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 39,
+        attack: 52,
+        defense: 43,
+        speed: 65
+    },
+    rarity: "common",
+    abilities: ["Blaze", "Solar Power"],
+    evolvesTo: [5]
+}, {
+    id: 5,
+    name: "Charmeleon",
+    type1: "Fire",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 58,
+        attack: 64,
+        defense: 58,
+        speed: 80
+    },
+    rarity: "uncommon",
+    abilities: ["Blaze", "Solar Power"],
+    evolvesFrom: 4,
+    evolvesTo: [6]
+}, {
+    id: 6,
+    name: "Charizard",
+    type1: "Fire",
+    type2: "Flying",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 78,
+        attack: 84,
+        defense: 78,
+        speed: 100
+    },
+    rarity: "rare",
+    abilities: ["Blaze", "Solar Power"],
+    evolvesFrom: 5
+}, {
+    id: 7,
+    name: "Squirtle",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 44,
+        attack: 48,
+        defense: 65,
+        speed: 43
+    },
+    rarity: "common",
+    abilities: ["Torrent", "Rain Dish"],
+    evolvesTo: [8]
+}, {
+    id: 8,
+    name: "Wartortle",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 59,
+        attack: 63,
+        defense: 80,
+        speed: 58
+    },
+    rarity: "uncommon",
+    abilities: ["Torrent", "Rain Dish"],
+    evolvesFrom: 7,
+    evolvesTo: [9]
+}, {
+    id: 9,
+    name: "Blastoise",
+    type1: "Water",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 79,
+        attack: 83,
+        defense: 100,
+        speed: 78
+    },
+    rarity: "rare",
+    abilities: ["Torrent", "Rain Dish"],
+    evolvesFrom: 8
+}, {
+    id: 10,
+    name: "Caterpie",
+    type1: "Bug",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 45,
+        attack: 30,
+        defense: 35,
+        speed: 45
+    },
+    rarity: "common",
+    abilities: ["Shield Dust"],
+    evolvesTo: [11]
+}, {
+    id: 11,
+    name: "Metapod",
+    type1: "Bug",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 50,
+        attack: 20,
+        defense: 55,
+        speed: 30
+    },
+    rarity: "common",
+    abilities: ["Shed Skin"],
+    evolvesFrom: 10,
+    evolvesTo: [12]
+}, {
+    id: 12,
+    name: "Butterfree",
+    type1: "Bug",
+    type2: "Flying",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 60,
+        attack: 45,
+        defense: 50,
+        speed: 70
+    },
+    rarity: "uncommon",
+    abilities: ["Compound Eyes"],
+    evolvesFrom: 11
+}, {
+    id: 13,
+    name: "Weedle",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 35,
+        defense: 30,
+        speed: 50
+    },
+    rarity: "common",
+    abilities: ["Shield Dust"],
+    evolvesTo: [14]
+}, {
+    id: 14,
+    name: "Kakuna",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 45,
+        attack: 25,
+        defense: 50,
+        speed: 35
+    },
+    rarity: "common",
+    abilities: ["Shed Skin"],
+    evolvesFrom: 13,
+    evolvesTo: [15]
+}, {
+    id: 15,
+    name: "Beedrill",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 65,
+        attack: 90,
+        defense: 40,
+        speed: 75
+    },
+    rarity: "uncommon",
+    abilities: ["Swarm"],
+    evolvesFrom: 14
+}, {
+    id: 16,
+    name: "Pidgey",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 45,
+        defense: 40,
+        speed: 56
+    },
+    rarity: "common",
+    abilities: ["Keen Eye", "Tangled Feet"],
+    evolvesTo: [17]
+}, {
+    id: 17,
+    name: "Pidgeotto",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 63,
+        attack: 60,
+        defense: 55,
+        speed: 71
+    },
+    rarity: "uncommon",
+    abilities: ["Keen Eye", "Tangled Feet"],
+    evolvesFrom: 16,
+    evolvesTo: [18]
+}, {
+    id: 18,
+    name: "Pidgeot",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 83,
+        attack: 80,
+        defense: 75,
+        speed: 101
+    },
+    rarity: "rare",
+    abilities: ["Keen Eye", "Tangled Feet"],
+    evolvesFrom: 17
+}, {
+    id: 19,
+    name: "Rattata",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 56,
+        defense: 35,
+        speed: 72
+    },
+    rarity: "common",
+    abilities: ["Run Away", "Guts"],
+    evolvesTo: [20]
+}, {
+    id: 20,
+    name: "Raticate",
+    type1: "Normal",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 55,
+        attack: 81,
+        defense: 60,
+        speed: 97
+    },
+    rarity: "uncommon",
+    abilities: ["Run Away", "Guts"],
+    evolvesFrom: 19
+}, {
+    id: 21,
+    name: "Spearow",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 60,
+        defense: 30,
+        speed: 70
+    },
+    rarity: "common",
+    abilities: ["Keen Eye"],
+    evolvesTo: [22]
+}, {
+    id: 22,
+    name: "Fearow",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 90,
+        defense: 65,
+        speed: 100
+    },
+    rarity: "uncommon",
+    abilities: ["Keen Eye"],
+    evolvesFrom: 21
+}, {
+    id: 23,
+    name: "Ekans",
+    type1: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 60,
+        defense: 44,
+        speed: 55
+    },
+    rarity: "common",
+    abilities: ["Intimidate", "Shed Skin"],
+    evolvesTo: [24]
+}, {
+    id: 24,
+    name: "Arbok",
+    type1: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 95,
+        defense: 69,
+        speed: 80
+    },
+    rarity: "uncommon",
+    abilities: ["Intimidate", "Shed Skin"],
+    evolvesFrom: 23
+}, {
+    id: 25,
+    name: "Pikachu",
+    type1: "Electric",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 55,
+        defense: 40,
+        speed: 90
+    },
+    rarity: "common",
+    abilities: ["Static", "Lightning Rod"],
+    evolvesTo: [26]
+}, {
+    id: 26,
+    name: "Raichu",
+    type1: "Electric",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 90,
+        defense: 55,
+        speed: 110
+    },
+    rarity: "uncommon",
+    abilities: ["Static", "Lightning Rod"],
+    evolvesFrom: 25
+}, {
+    id: 27,
+    name: "Sandshrew",
+    type1: "Ground",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 50,
+        attack: 75,
+        defense: 85,
+        speed: 40
+    },
+    rarity: "common",
+    abilities: ["Sand Veil"],
+    evolvesTo: [28]
+}, {
+    id: 28,
+    name: "Sandslash",
+    type1: "Ground",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 75,
+        attack: 100,
+        defense: 110,
+        speed: 65
+    },
+    rarity: "uncommon",
+    abilities: ["Sand Veil"],
+    evolvesFrom: 27
+}, {
+    id: 29,
+    name: "Nidoran♀",
+    type1: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 55,
+        attack: 47,
+        defense: 52,
+        speed: 41
+    },
+    rarity: "common",
+    abilities: ["Poison Point", "Rivalry"],
+    evolvesTo: [30]
+}, {
+    id: 30,
+    name: "Nidorina",
+    type1: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 70,
+        attack: 62,
+        defense: 67,
+        speed: 56
+    },
+    rarity: "uncommon",
+    abilities: ["Poison Point", "Rivalry"],
+    evolvesFrom: 29,
+    evolvesTo: [31]
+}, {
+    id: 31,
+    name: "Nidoqueen",
+    type1: "Poison",
+    type2: "Ground",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 90,
+        attack: 92,
+        defense: 87,
+        speed: 76
+    },
+    rarity: "rare",
+    abilities: ["Poison Point", "Rivalry"],
+    evolvesFrom: 30
+}, {
+    id: 32,
+    name: "Nidoran♂",
+    type1: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 46,
+        attack: 57,
+        defense: 40,
+        speed: 50
+    },
+    rarity: "common",
+    abilities: ["Poison Point", "Rivalry"],
+    evolvesTo: [33]
+}, {
+    id: 33,
+    name: "Nidorino",
+    type1: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 61,
+        attack: 72,
+        defense: 57,
+        speed: 65
+    },
+    rarity: "uncommon",
+    abilities: ["Poison Point", "Rivalry"],
+    evolvesFrom: 32,
+    evolvesTo: [34]
+}, {
+    id: 34,
+    name: "Nidoking",
+    type1: "Poison",
+    type2: "Ground",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 81,
+        attack: 102,
+        defense: 77,
+        speed: 85
+    },
+    rarity: "rare",
+    abilities: ["Poison Point", "Rivalry"],
+    evolvesFrom: 33
+}, {
+    id: 35,
+    name: "Clefairy",
+    type1: "Fairy",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 70,
+        attack: 45,
+        defense: 48,
+        speed: 35
+    },
+    rarity: "uncommon",
+    abilities: ["Cute Charm", "Magic Guard"],
+    evolvesTo: [36]
+}, {
+    id: 36,
+    name: "Clefable",
+    type1: "Fairy",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 95,
+        attack: 70,
+        defense: 73,
+        speed: 60
+    },
+    rarity: "rare",
+    abilities: ["Cute Charm", "Magic Guard"],
+    evolvesFrom: 35
+}, {
+    id: 37,
+    name: "Vulpix",
+    type1: "Fire",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 38,
+        attack: 41,
+        defense: 40,
+        speed: 65
+    },
+    rarity: "common",
+    abilities: ["Flash Fire"],
+    evolvesTo: [38]
+}, {
+    id: 38,
+    name: "Ninetales",
+    type1: "Fire",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 73,
+        attack: 76,
+        defense: 75,
+        speed: 100
+    },
+    rarity: "rare",
+    abilities: ["Flash Fire"],
+    evolvesFrom: 37
+}, {
+    id: 39,
+    name: "Jigglypuff",
+    type1: "Normal",
+    type2: "Fairy",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 115,
+        attack: 45,
+        defense: 20,
+        speed: 20
+    },
+    rarity: "common",
+    abilities: ["Cute Charm"],
+    evolvesTo: [40]
+}, {
+    id: 40,
+    name: "Wigglytuff",
+    type1: "Normal",
+    type2: "Fairy",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 140,
+        attack: 70,
+        defense: 45,
+        speed: 45
+    },
+    rarity: "uncommon",
+    abilities: ["Cute Charm"],
+    evolvesFrom: 39
+}, {
+    id: 41,
+    name: "Zubat",
+    type1: "Poison",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 45,
+        defense: 35,
+        speed: 55
+    },
+    rarity: "common",
+    abilities: ["Inner Focus"],
+    evolvesTo: [42]
+}, {
+    id: 42,
+    name: "Golbat",
+    type1: "Poison",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 75,
+        attack: 80,
+        defense: 70,
+        speed: 90
+    },
+    rarity: "uncommon",
+    abilities: ["Inner Focus"],
+    evolvesFrom: 41,
+    evolvesTo: [169]
+}, {
+    id: 43,
+    name: "Oddish",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 45,
+        attack: 50,
+        defense: 55,
+        speed: 30
+    },
+    rarity: "common",
+    abilities: ["Chlorophyll"],
+    evolvesTo: [44]
+}, {
+    id: 44,
+    name: "Gloom",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 65,
+        defense: 70,
+        speed: 40
+    },
+    rarity: "uncommon",
+    abilities: ["Chlorophyll"],
+    evolvesFrom: 43,
+    evolvesTo: [45, 182]
+}, {
+    id: 45,
+    name: "Vileplume",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 75,
+        attack: 80,
+        defense: 85,
+        speed: 50
+    },
+    rarity: "rare",
+    abilities: ["Chlorophyll"],
+    evolvesFrom: 44
+}, {
+    id: 46,
+    name: "Paras",
+    type1: "Bug",
+    type2: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 70,
+        defense: 55,
+        speed: 25
+    },
+    rarity: "common",
+    abilities: ["Effect Spore"],
+    evolvesTo: [47]
+}, {
+    id: 47,
+    name: "Parasect",
+    type1: "Bug",
+    type2: "Grass",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 95,
+        defense: 80,
+        speed: 30
+    },
+    rarity: "uncommon",
+    abilities: ["Effect Spore"],
+    evolvesFrom: 46
+}, {
+    id: 48,
+    name: "Venonat",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 60,
+        attack: 55,
+        defense: 50,
+        speed: 45
+    },
+    rarity: "common",
+    abilities: ["Compound Eyes"],
+    evolvesTo: [49]
+}, {
+    id: 49,
+    name: "Venomoth",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 70,
+        attack: 65,
+        defense: 60,
+        speed: 90
+    },
+    rarity: "uncommon",
+    abilities: ["Shield Dust"],
+    evolvesFrom: 48
+}, {
+    id: 50,
+    name: "Diglett",
+    type1: "Ground",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 10,
+        attack: 55,
+        defense: 25,
+        speed: 95
+    },
+    rarity: "common",
+    abilities: ["Sand Veil", "Arena Trap"],
+    evolvesTo: [51]
+}, {
+    id: 51,
+    name: "Dugtrio",
+    type1: "Ground",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 35,
+        attack: 100,
+        defense: 50,
+        speed: 120
+    },
+    rarity: "uncommon",
+    abilities: ["Sand Veil", "Arena Trap"],
+    evolvesFrom: 50
+}, {
+    id: 52,
+    name: "Meowth",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 45,
+        defense: 35,
+        speed: 90
+    },
+    rarity: "common",
+    abilities: ["Pickup"],
+    evolvesTo: [53]
+}, {
+    id: 53,
+    name: "Persian",
+    type1: "Normal",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 70,
+        defense: 60,
+        speed: 115
+    },
+    rarity: "uncommon",
+    abilities: ["Limber"],
+    evolvesFrom: 52
+}, {
+    id: 54,
+    name: "Psyduck",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 50,
+        attack: 52,
+        defense: 48,
+        speed: 55
+    },
+    rarity: "common",
+    abilities: ["Damp", "Cloud Nine"],
+    evolvesTo: [55]
+}, {
+    id: 55,
+    name: "Golduck",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 80,
+        attack: 82,
+        defense: 78,
+        speed: 85
+    },
+    rarity: "uncommon",
+    abilities: ["Damp", "Cloud Nine"],
+    evolvesFrom: 54
+}, {
+    id: 56,
+    name: "Mankey",
+    type1: "Fighting",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 80,
+        defense: 35,
+        speed: 70
+    },
+    rarity: "common",
+    abilities: ["Vital Spirit", "Anger Point"],
+    evolvesTo: [57]
+}, {
+    id: 57,
+    name: "Primeape",
+    type1: "Fighting",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 105,
+        defense: 60,
+        speed: 95
+    },
+    rarity: "uncommon",
+    abilities: ["Vital Spirit", "Anger Point"],
+    evolvesFrom: 56
+}, {
+    id: 58,
+    name: "Growlithe",
+    type1: "Fire",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 55,
+        attack: 70,
+        defense: 45,
+        speed: 60
+    },
+    rarity: "common",
+    abilities: ["Intimidate", "Flash Fire"],
+    evolvesTo: [59]
+}, {
+    id: 59,
+    name: "Arcanine",
+    type1: "Fire",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 90,
+        attack: 110,
+        defense: 80,
+        speed: 95
+    },
+    rarity: "rare",
+    abilities: ["Intimidate", "Flash Fire"],
+    evolvesFrom: 58
+}, {
+    id: 60,
+    name: "Poliwag",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 50,
+        defense: 40,
+        speed: 90
+    },
+    rarity: "common",
+    abilities: ["Water Absorb", "Damp"],
+    evolvesTo: [61]
+}, {
+    id: 61,
+    name: "Poliwhirl",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 65,
+        defense: 65,
+        speed: 90
+    },
+    rarity: "uncommon",
+    abilities: ["Water Absorb", "Damp"],
+    evolvesFrom: 60,
+    evolvesTo: [62, 186]
+}, {
+    id: 62,
+    name: "Poliwrath",
+    type1: "Water",
+    type2: "Fighting",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 90,
+        attack: 95,
+        defense: 95,
+        speed: 70
+    },
+    rarity: "rare",
+    abilities: ["Water Absorb", "Damp"],
+    evolvesFrom: 61
+}, {
+    id: 63,
+    name: "Abra",
+    type1: "Psychic",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 25,
+        attack: 20,
+        defense: 15,
+        speed: 90
+    },
+    rarity: "uncommon",
+    abilities: ["Synchronize", "Inner Focus"],
+    evolvesTo: [64]
+}, {
+    id: 64,
+    name: "Kadabra",
+    type1: "Psychic",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 40,
+        attack: 35,
+        defense: 30,
+        speed: 105
+    },
+    rarity: "rare",
+    abilities: ["Synchronize", "Inner Focus"],
+    evolvesFrom: 63,
+    evolvesTo: [65]
+}, {
+    id: 65,
+    name: "Alakazam",
+    type1: "Psychic",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 55,
+        attack: 50,
+        defense: 45,
+        speed: 120
+    },
+    rarity: "rare",
+    abilities: ["Synchronize", "Inner Focus"],
+    evolvesFrom: 64
+}, {
+    id: 66,
+    name: "Machop",
+    type1: "Fighting",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 70,
+        attack: 80,
+        defense: 50,
+        speed: 35
+    },
+    rarity: "common",
+    abilities: ["Guts"],
+    evolvesTo: [67]
+}, {
+    id: 67,
+    name: "Machoke",
+    type1: "Fighting",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 80,
+        attack: 100,
+        defense: 70,
+        speed: 45
+    },
+    rarity: "uncommon",
+    abilities: ["Guts"],
+    evolvesFrom: 66,
+    evolvesTo: [68]
+}, {
+    id: 68,
+    name: "Machamp",
+    type1: "Fighting",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 90,
+        attack: 130,
+        defense: 80,
+        speed: 55
+    },
+    rarity: "rare",
+    abilities: ["Guts"],
+    evolvesFrom: 67
+}, {
+    id: 69,
+    name: "Bellsprout",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 50,
+        attack: 75,
+        defense: 35,
+        speed: 40
+    },
+    rarity: "common",
+    abilities: ["Chlorophyll"],
+    evolvesTo: [70]
+}, {
+    id: 70,
+    name: "Weepinbell",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 90,
+        defense: 50,
+        speed: 55
+    },
+    rarity: "uncommon",
+    abilities: ["Chlorophyll"],
+    evolvesFrom: 69,
+    evolvesTo: [71]
+}, {
+    id: 71,
+    name: "Victreebel",
+    type1: "Grass",
+    type2: "Poison",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 80,
+        attack: 105,
+        defense: 65,
+        speed: 70
+    },
+    rarity: "rare",
+    abilities: ["Chlorophyll"],
+    evolvesFrom: 70
+}, {
+    id: 72,
+    name: "Tentacool",
+    type1: "Water",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 40,
+        defense: 35,
+        speed: 70
+    },
+    rarity: "common",
+    abilities: ["Clear Body", "Liquid Ooze"],
+    evolvesTo: [73]
+}, {
+    id: 73,
+    name: "Tentacruel",
+    type1: "Water",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 80,
+        attack: 70,
+        defense: 65,
+        speed: 100
+    },
+    rarity: "uncommon",
+    abilities: ["Clear Body", "Liquid Ooze"],
+    evolvesFrom: 72
+}, {
+    id: 74,
+    name: "Geodude",
+    type1: "Rock",
+    type2: "Ground",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 80,
+        defense: 100,
+        speed: 20
+    },
+    rarity: "common",
+    abilities: ["Rock Head", "Sturdy"],
+    evolvesTo: [75]
+}, {
+    id: 75,
+    name: "Graveler",
+    type1: "Rock",
+    type2: "Ground",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 55,
+        attack: 95,
+        defense: 115,
+        speed: 35
+    },
+    rarity: "uncommon",
+    abilities: ["Rock Head", "Sturdy"],
+    evolvesFrom: 74,
+    evolvesTo: [76]
+}, {
+    id: 76,
+    name: "Golem",
+    type1: "Rock",
+    type2: "Ground",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 80,
+        attack: 120,
+        defense: 130,
+        speed: 45
+    },
+    rarity: "rare",
+    abilities: ["Rock Head", "Sturdy"],
+    evolvesFrom: 75
+}, {
+    id: 77,
+    name: "Ponyta",
+    type1: "Fire",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 50,
+        attack: 85,
+        defense: 55,
+        speed: 90
+    },
+    rarity: "common",
+    abilities: ["Run Away", "Flash Fire"],
+    evolvesTo: [78]
+}, {
+    id: 78,
+    name: "Rapidash",
+    type1: "Fire",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 100,
+        defense: 70,
+        speed: 105
+    },
+    rarity: "uncommon",
+    abilities: ["Run Away", "Flash Fire"],
+    evolvesFrom: 77
+}, {
+    id: 79,
+    name: "Slowpoke",
+    type1: "Water",
+    type2: "Psychic",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 90,
+        attack: 65,
+        defense: 65,
+        speed: 15
+    },
+    rarity: "common",
+    abilities: ["Oblivious", "Own Tempo"],
+    evolvesTo: [80, 199]
+}, {
+    id: 80,
+    name: "Slowbro",
+    type1: "Water",
+    type2: "Psychic",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 95,
+        attack: 75,
+        defense: 110,
+        speed: 30
+    },
+    rarity: "uncommon",
+    abilities: ["Oblivious", "Own Tempo"],
+    evolvesFrom: 79
+}, {
+    id: 81,
+    name: "Magnemite",
+    type1: "Electric",
+    type2: "Steel",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 25,
+        attack: 35,
+        defense: 70,
+        speed: 45
+    },
+    rarity: "common",
+    abilities: ["Magnet Pull", "Sturdy"],
+    evolvesTo: [82]
+}, {
+    id: 82,
+    name: "Magneton",
+    type1: "Electric",
+    type2: "Steel",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 50,
+        attack: 60,
+        defense: 95,
+        speed: 70
+    },
+    rarity: "uncommon",
+    abilities: ["Magnet Pull", "Sturdy"],
+    evolvesFrom: 81,
+    evolvesTo: [462]
+}, {
+    id: 83,
+    name: "Farfetchd",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 52,
+        attack: 90,
+        defense: 55,
+        speed: 60
+    },
+    rarity: "uncommon",
+    abilities: ["Keen Eye", "Inner Focus"]
+}, {
+    id: 84,
+    name: "Doduo",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 85,
+        defense: 45,
+        speed: 75
+    },
+    rarity: "common",
+    abilities: ["Run Away", "Early Bird"],
+    evolvesTo: [85]
+}, {
+    id: 85,
+    name: "Dodrio",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 110,
+        defense: 70,
+        speed: 110
+    },
+    rarity: "uncommon",
+    abilities: ["Run Away", "Early Bird"],
+    evolvesFrom: 84
+}, {
+    id: 86,
+    name: "Seel",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 45,
+        defense: 55,
+        speed: 45
+    },
+    rarity: "uncommon",
+    abilities: ["Thick Fat", "Hydration"],
+    evolvesTo: [87]
+}, {
+    id: 87,
+    name: "Dewgong",
+    type1: "Water",
+    type2: "Ice",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 90,
+        attack: 70,
+        defense: 80,
+        speed: 70
+    },
+    rarity: "rare",
+    abilities: ["Thick Fat", "Hydration"],
+    evolvesFrom: 86
+}, {
+    id: 88,
+    name: "Grimer",
+    type1: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 80,
+        attack: 80,
+        defense: 50,
+        speed: 25
+    },
+    rarity: "common",
+    abilities: ["Stench", "Sticky Hold"],
+    evolvesTo: [89]
+}, {
+    id: 89,
+    name: "Muk",
+    type1: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 105,
+        attack: 105,
+        defense: 75,
+        speed: 50
+    },
+    rarity: "uncommon",
+    abilities: ["Stench", "Sticky Hold"],
+    evolvesFrom: 88
+}, {
+    id: 90,
+    name: "Shellder",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 65,
+        defense: 100,
+        speed: 40
+    },
+    rarity: "common",
+    abilities: ["Shell Armor", "Skill Link"],
+    evolvesTo: [91]
+}, {
+    id: 91,
+    name: "Cloyster",
+    type1: "Water",
+    type2: "Ice",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 50,
+        attack: 95,
+        defense: 180,
+        speed: 70
+    },
+    rarity: "uncommon",
+    abilities: ["Shell Armor", "Skill Link"],
+    evolvesFrom: 90
+}, {
+    id: 92,
+    name: "Gastly",
+    type1: "Ghost",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 35,
+        defense: 30,
+        speed: 80
+    },
+    rarity: "uncommon",
+    abilities: ["Levitate"],
+    evolvesTo: [93]
+}, {
+    id: 93,
+    name: "Haunter",
+    type1: "Ghost",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 45,
+        attack: 50,
+        defense: 45,
+        speed: 95
+    },
+    rarity: "rare",
+    abilities: ["Levitate"],
+    evolvesFrom: 92,
+    evolvesTo: [94]
+}, {
+    id: 94,
+    name: "Gengar",
+    type1: "Ghost",
+    type2: "Poison",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 60,
+        attack: 65,
+        defense: 60,
+        speed: 110
+    },
+    rarity: "rare",
+    abilities: ["Cursed Body"],
+    evolvesFrom: 93
+}, {
+    id: 95,
+    name: "Onix",
+    type1: "Rock",
+    type2: "Ground",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 45,
+        defense: 160,
+        speed: 70
+    },
+    rarity: "uncommon",
+    abilities: ["Rock Head", "Sturdy"],
+    evolvesTo: [208]
+}, {
+    id: 96,
+    name: "Drowzee",
+    type1: "Psychic",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 60,
+        attack: 48,
+        defense: 45,
+        speed: 42
+    },
+    rarity: "common",
+    abilities: ["Insomnia", "Forewarn"],
+    evolvesTo: [97]
+}, {
+    id: 97,
+    name: "Hypno",
+    type1: "Psychic",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 85,
+        attack: 73,
+        defense: 70,
+        speed: 67
+    },
+    rarity: "uncommon",
+    abilities: ["Insomnia", "Forewarn"],
+    evolvesFrom: 96
+}, {
+    id: 98,
+    name: "Krabby",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 105,
+        defense: 90,
+        speed: 50
+    },
+    rarity: "common",
+    abilities: ["Hyper Cutter", "Shell Armor"],
+    evolvesTo: [99]
+}, {
+    id: 99,
+    name: "Kingler",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 55,
+        attack: 130,
+        defense: 115,
+        speed: 75
+    },
+    rarity: "uncommon",
+    abilities: ["Hyper Cutter", "Shell Armor"],
+    evolvesFrom: 98
+}, {
+    id: 100,
+    name: "Voltorb",
+    type1: "Electric",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 30,
+        defense: 50,
+        speed: 100
+    },
+    rarity: "common",
+    abilities: ["Soundproof", "Static"],
+    evolvesTo: [101]
+}, {
+    id: 101,
+    name: "Electrode",
+    type1: "Electric",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 50,
+        defense: 70,
+        speed: 150
+    },
+    rarity: "uncommon",
+    abilities: ["Soundproof", "Static"],
+    evolvesFrom: 100
+}, {
+    id: 102,
+    name: "Exeggcute",
+    type1: "Grass",
+    type2: "Psychic",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 60,
+        attack: 40,
+        defense: 80,
+        speed: 40
+    },
+    rarity: "uncommon",
+    abilities: ["Chlorophyll"],
+    evolvesTo: [103]
+}, {
+    id: 103,
+    name: "Exeggutor",
+    type1: "Grass",
+    type2: "Psychic",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 95,
+        attack: 95,
+        defense: 85,
+        speed: 55
+    },
+    rarity: "rare",
+    abilities: ["Chlorophyll"],
+    evolvesFrom: 102
+}, {
+    id: 104,
+    name: "Cubone",
+    type1: "Ground",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 50,
+        attack: 50,
+        defense: 95,
+        speed: 35
+    },
+    rarity: "common",
+    abilities: ["Rock Head", "Lightning Rod"],
+    evolvesTo: [105]
+}, {
+    id: 105,
+    name: "Marowak",
+    type1: "Ground",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 80,
+        defense: 110,
+        speed: 45
+    },
+    rarity: "uncommon",
+    abilities: ["Rock Head", "Lightning Rod"],
+    evolvesFrom: 104
+}, {
+    id: 106,
+    name: "Hitmonlee",
+    type1: "Fighting",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 50,
+        attack: 120,
+        defense: 53,
+        speed: 87
+    },
+    rarity: "rare",
+    abilities: ["Limber", "Reckless"],
+    evolvesFrom: 236
+}, {
+    id: 107,
+    name: "Hitmonchan",
+    type1: "Fighting",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 50,
+        attack: 105,
+        defense: 79,
+        speed: 76
+    },
+    rarity: "rare",
+    abilities: ["Keen Eye", "Iron Fist"],
+    evolvesFrom: 236
+}, {
+    id: 108,
+    name: "Lickitung",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 90,
+        attack: 55,
+        defense: 75,
+        speed: 30
+    },
+    rarity: "uncommon",
+    abilities: ["Own Tempo", "Oblivious"],
+    evolvesTo: [463]
+}, {
+    id: 109,
+    name: "Koffing",
+    type1: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 65,
+        defense: 95,
+        speed: 35
+    },
+    rarity: "common",
+    abilities: ["Levitate"],
+    evolvesTo: [110]
+}, {
+    id: 110,
+    name: "Weezing",
+    type1: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 90,
+        defense: 120,
+        speed: 60
+    },
+    rarity: "uncommon",
+    abilities: ["Levitate"],
+    evolvesFrom: 109
+}, {
+    id: 111,
+    name: "Rhyhorn",
+    type1: "Ground",
+    type2: "Rock",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 80,
+        attack: 85,
+        defense: 95,
+        speed: 25
+    },
+    rarity: "common",
+    abilities: ["Lightning Rod", "Rock Head"],
+    evolvesTo: [112]
+}, {
+    id: 112,
+    name: "Rhydon",
+    type1: "Ground",
+    type2: "Rock",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 105,
+        attack: 130,
+        defense: 120,
+        speed: 40
+    },
+    rarity: "uncommon",
+    abilities: ["Lightning Rod", "Rock Head"],
+    evolvesFrom: 111,
+    evolvesTo: [464]
+}, {
+    id: 113,
+    name: "Chansey",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 250,
+        attack: 5,
+        defense: 5,
+        speed: 50
+    },
+    rarity: "rare",
+    abilities: ["Natural Cure", "Serene Grace"],
+    evolvesTo: [242],
+    evolvesFrom: 440
+}, {
+    id: 114,
+    name: "Tangela",
+    type1: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 55,
+        defense: 115,
+        speed: 60
+    },
+    rarity: "uncommon",
+    abilities: ["Chlorophyll", "Leaf Guard"],
+    evolvesTo: [465]
+}, {
+    id: 115,
+    name: "Kangaskhan",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 105,
+        attack: 95,
+        defense: 80,
+        speed: 90
+    },
+    rarity: "rare",
+    abilities: ["Early Bird", "Scrappy"]
+}, {
+    id: 116,
+    name: "Horsea",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 40,
+        defense: 70,
+        speed: 60
+    },
+    rarity: "common",
+    abilities: ["Swift Swim", "Sniper"],
+    evolvesTo: [117]
+}, {
+    id: 117,
+    name: "Seadra",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 55,
+        attack: 65,
+        defense: 95,
+        speed: 85
+    },
+    rarity: "uncommon",
+    abilities: ["Poison Point", "Sniper"],
+    evolvesFrom: 116,
+    evolvesTo: [230]
+}, {
+    id: 118,
+    name: "Goldeen",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 45,
+        attack: 67,
+        defense: 60,
+        speed: 63
+    },
+    rarity: "common",
+    abilities: ["Swift Swim", "Water Veil"],
+    evolvesTo: [119]
+}, {
+    id: 119,
+    name: "Seaking",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 80,
+        attack: 92,
+        defense: 65,
+        speed: 68
+    },
+    rarity: "uncommon",
+    abilities: ["Swift Swim", "Water Veil"],
+    evolvesFrom: 118
+}, {
+    id: 120,
+    name: "Staryu",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 45,
+        defense: 55,
+        speed: 85
+    },
+    rarity: "common",
+    abilities: ["Illuminate", "Natural Cure"],
+    evolvesTo: [121]
+}, {
+    id: 121,
+    name: "Starmie",
+    type1: "Water",
+    type2: "Psychic",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 75,
+        defense: 85,
+        speed: 115
+    },
+    rarity: "uncommon",
+    abilities: ["Illuminate", "Natural Cure"],
+    evolvesFrom: 120
+}, {
+    id: 122,
+    name: "Mr. Mime",
+    type1: "Psychic",
+    type2: "Fairy",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 45,
+        defense: 65,
+        speed: 90
+    },
+    rarity: "rare",
+    abilities: ["Soundproof", "Filter"],
+    evolvesFrom: 439
+}, {
+    id: 123,
+    name: "Scyther",
+    type1: "Bug",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 70,
+        attack: 110,
+        defense: 80,
+        speed: 105
+    },
+    rarity: "uncommon",
+    abilities: ["Swarm", "Technician"],
+    evolvesTo: [212]
+}, {
+    id: 124,
+    name: "Jynx",
+    type1: "Ice",
+    type2: "Psychic",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 50,
+        defense: 35,
+        speed: 95
+    },
+    rarity: "rare",
+    abilities: ["Oblivious", "Forewarn"],
+    evolvesFrom: 238
+}, {
+    id: 125,
+    name: "Electabuzz",
+    type1: "Electric",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 83,
+        defense: 57,
+        speed: 105
+    },
+    rarity: "rare",
+    abilities: ["Static"],
+    evolvesTo: [466],
+    evolvesFrom: 239
+}, {
+    id: 126,
+    name: "Magmar",
+    type1: "Fire",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 95,
+        defense: 57,
+        speed: 93
+    },
+    rarity: "rare",
+    abilities: ["Flame Body"],
+    evolvesTo: [467],
+    evolvesFrom: 240
+}, {
+    id: 127,
+    name: "Pinsir",
+    type1: "Bug",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 125,
+        defense: 100,
+        speed: 85
+    },
+    rarity: "uncommon",
+    abilities: ["Hyper Cutter", "Mold Breaker"]
+}, {
+    id: 128,
+    name: "Tauros",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 75,
+        attack: 100,
+        defense: 95,
+        speed: 110
+    },
+    rarity: "uncommon",
+    abilities: ["Intimidate", "Anger Point"]
+}, {
+    id: 129,
+    name: "Magikarp",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 20,
+        attack: 10,
+        defense: 55,
+        speed: 80
+    },
+    rarity: "common",
+    abilities: ["Swift Swim"],
+    evolvesTo: [130]
+}, {
+    id: 130,
+    name: "Gyarados",
+    type1: "Water",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 95,
+        attack: 125,
+        defense: 79,
+        speed: 81
+    },
+    rarity: "rare",
+    abilities: ["Intimidate"],
+    evolvesFrom: 129
+}, {
+    id: 131,
+    name: "Lapras",
+    type1: "Water",
+    type2: "Ice",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 130,
+        attack: 85,
+        defense: 80,
+        speed: 60
+    },
+    rarity: "rare",
+    abilities: ["Water Absorb", "Shell Armor"]
+}, {
+    id: 133,
+    name: "Eevee",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 55,
+        attack: 55,
+        defense: 50,
+        speed: 55
+    },
+    rarity: "uncommon",
+    abilities: ["Run Away", "Adaptability"],
+    evolvesTo: [134, 135, 136]
+}, {
+    id: 134,
+    name: "Vaporeon",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 130,
+        attack: 65,
+        defense: 60,
+        speed: 65
+    },
+    rarity: "rare",
+    abilities: ["Water Absorb"],
+    evolvesFrom: 133
+}, {
+    id: 135,
+    name: "Jolteon",
+    type1: "Electric",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 65,
+        defense: 60,
+        speed: 130
+    },
+    rarity: "rare",
+    abilities: ["Volt Absorb"],
+    evolvesFrom: 133
+}, {
+    id: 136,
+    name: "Flareon",
+    type1: "Fire",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 130,
+        defense: 60,
+        speed: 65
+    },
+    rarity: "rare",
+    abilities: ["Flash Fire"],
+    evolvesFrom: 133
+}, {
+    id: 137,
+    name: "Porygon",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 65,
+        attack: 60,
+        defense: 70,
+        speed: 40
+    },
+    rarity: "uncommon",
+    abilities: ["Trace", "Download"],
+    evolvesTo: [233]
+}, {
+    id: 138,
+    name: "Omanyte",
+    type1: "Rock",
+    type2: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 40,
+        defense: 100,
+        speed: 35
+    },
+    rarity: "rare",
+    abilities: ["Swift Swim", "Shell Armor"],
+    evolvesTo: [139]
+}, {
+    id: 139,
+    name: "Omastar",
+    type1: "Rock",
+    type2: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 70,
+        attack: 60,
+        defense: 125,
+        speed: 55
+    },
+    rarity: "rare",
+    abilities: ["Swift Swim", "Shell Armor"],
+    evolvesFrom: 138
+}, {
+    id: 140,
+    name: "Kabuto",
+    type1: "Rock",
+    type2: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 30,
+        attack: 80,
+        defense: 90,
+        speed: 55
+    },
+    rarity: "rare",
+    abilities: ["Swift Swim", "Battle Armor"],
+    evolvesTo: [141]
+}, {
+    id: 141,
+    name: "Kabutops",
+    type1: "Rock",
+    type2: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 115,
+        defense: 105,
+        speed: 80
+    },
+    rarity: "rare",
+    abilities: ["Swift Swim", "Battle Armor"],
+    evolvesFrom: 140
+}, {
+    id: 142,
+    name: "Aerodactyl",
+    type1: "Rock",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 80,
+        attack: 105,
+        defense: 65,
+        speed: 130
+    },
+    rarity: "rare",
+    abilities: ["Rock Head", "Pressure"]
+}, {
+    id: 143,
+    name: "Snorlax",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 160,
+        attack: 110,
+        defense: 65,
+        speed: 30
+    },
+    rarity: "rare",
+    abilities: ["Immunity", "Thick Fat"],
+    evolvesFrom: 446
+}, {
+    id: 144,
+    name: "Articuno",
+    type1: "Ice",
+    type2: "Flying",
+    evolutionTier: 4,
+    baseStats: {
+        hp: 90,
+        attack: 85,
+        defense: 100,
+        speed: 85
+    },
+    rarity: "legendary",
+    abilities: ["Pressure", "Snow Cloak"]
+}, {
+    id: 145,
+    name: "Zapdos",
+    type1: "Electric",
+    type2: "Flying",
+    evolutionTier: 4,
+    baseStats: {
+        hp: 90,
+        attack: 90,
+        defense: 85,
+        speed: 100
+    },
+    rarity: "legendary",
+    abilities: ["Pressure", "Static"]
+}, {
+    id: 146,
+    name: "Moltres",
+    type1: "Fire",
+    type2: "Flying",
+    evolutionTier: 4,
+    baseStats: {
+        hp: 90,
+        attack: 100,
+        defense: 90,
+        speed: 90
+    },
+    rarity: "legendary",
+    abilities: ["Pressure", "Flame Body"]
+}, {
+    id: 147,
+    name: "Dratini",
+    type1: "Dragon",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 41,
+        attack: 64,
+        defense: 45,
+        speed: 50
+    },
+    rarity: "rare",
+    abilities: ["Shed Skin"],
+    evolvesTo: [148]
+}, {
+    id: 148,
+    name: "Dragonair",
+    type1: "Dragon",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 61,
+        attack: 84,
+        defense: 65,
+        speed: 70
+    },
+    rarity: "rare",
+    abilities: ["Shed Skin"],
+    evolvesFrom: 147,
+    evolvesTo: [149]
+}, {
+    id: 149,
+    name: "Dragonite",
+    type1: "Dragon",
+    type2: "Flying",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 91,
+        attack: 134,
+        defense: 95,
+        speed: 80
+    },
+    rarity: "rare",
+    abilities: ["Inner Focus"],
+    evolvesFrom: 148
+}, {
+    id: 150,
+    name: "Mewtwo",
+    type1: "Psychic",
+    evolutionTier: 4,
+    baseStats: {
+        hp: 106,
+        attack: 110,
+        defense: 90,
+        speed: 130
+    },
+    rarity: "legendary",
+    abilities: ["Pressure", "Unnerve"]
+}, {
+    id: 151,
+    name: "Mew",
+    type1: "Psychic",
+    evolutionTier: 4,
+    baseStats: {
+        hp: 100,
+        attack: 100,
+        defense: 100,
+        speed: 100
+    },
+    rarity: "legendary",
+    abilities: ["Synchronize"]
+}, {
+    id: 152,
+    name: "Chikorita",
+    type1: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 45,
+        attack: 49,
+        defense: 65,
+        speed: 45
+    },
+    rarity: "common",
+    abilities: ["Overgrow"],
+    evolvesTo: [153]
+}, {
+    id: 153,
+    name: "Bayleef",
+    type1: "Grass",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 62,
+        defense: 80,
+        speed: 60
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow"],
+    evolvesFrom: 152,
+    evolvesTo: [154]
+}, {
+    id: 154,
+    name: "Meganium",
+    type1: "Grass",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 80,
+        attack: 82,
+        defense: 100,
+        speed: 80
+    },
+    rarity: "rare",
+    abilities: ["Overgrow"],
+    evolvesFrom: 153
+}, {
+    id: 155,
+    name: "Cyndaquil",
+    type1: "Fire",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 39,
+        attack: 52,
+        defense: 43,
+        speed: 65
+    },
+    rarity: "common",
+    abilities: ["Blaze"],
+    evolvesTo: [156]
+}, {
+    id: 156,
+    name: "Quilava",
+    type1: "Fire",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 58,
+        attack: 64,
+        defense: 58,
+        speed: 80
+    },
+    rarity: "uncommon",
+    abilities: ["Blaze"],
+    evolvesFrom: 155,
+    evolvesTo: [157]
+}, {
+    id: 157,
+    name: "Typhlosion",
+    type1: "Fire",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 78,
+        attack: 84,
+        defense: 78,
+        speed: 100
+    },
+    rarity: "rare",
+    abilities: ["Blaze"],
+    evolvesFrom: 156
+}, {
+    id: 158,
+    name: "Totodile",
+    type1: "Water",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 50,
+        attack: 65,
+        defense: 64,
+        speed: 43
+    },
+    rarity: "common",
+    abilities: ["Torrent"],
+    evolvesTo: [159]
+}, {
+    id: 159,
+    name: "Croconaw",
+    type1: "Water",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 80,
+        defense: 80,
+        speed: 58
+    },
+    rarity: "uncommon",
+    abilities: ["Torrent"],
+    evolvesFrom: 158,
+    evolvesTo: [160]
+}, {
+    id: 160,
+    name: "Feraligatr",
+    type1: "Water",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 85,
+        attack: 105,
+        defense: 100,
+        speed: 78
+    },
+    rarity: "rare",
+    abilities: ["Torrent"],
+    evolvesFrom: 159
+}, {
+    id: 161,
+    name: "Sentret",
+    type1: "Normal",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 46,
+        defense: 34,
+        speed: 20
+    },
+    rarity: "common",
+    abilities: ["Run Away", "Keen Eye"],
+    evolvesTo: [162]
+}, {
+    id: 162,
+    name: "Furret",
+    type1: "Normal",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 85,
+        attack: 76,
+        defense: 64,
+        speed: 90
+    },
+    rarity: "uncommon",
+    abilities: ["Run Away", "Keen Eye"],
+    evolvesFrom: 161
+}, {
+    id: 163,
+    name: "Hoothoot",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 60,
+        attack: 30,
+        defense: 30,
+        speed: 50
+    },
+    rarity: "common",
+    abilities: ["Insomnia", "Keen Eye"],
+    evolvesTo: [164]
+}, {
+    id: 164,
+    name: "Noctowl",
+    type1: "Normal",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 100,
+        attack: 50,
+        defense: 50,
+        speed: 70
+    },
+    rarity: "uncommon",
+    abilities: ["Insomnia", "Keen Eye"],
+    evolvesFrom: 163
+}, {
+    id: 165,
+    name: "Ledyba",
+    type1: "Bug",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 20,
+        defense: 30,
+        speed: 55
+    },
+    rarity: "common",
+    abilities: ["Swarm", "Early Bird"],
+    evolvesTo: [166]
+}, {
+    id: 166,
+    name: "Ledian",
+    type1: "Bug",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 55,
+        attack: 35,
+        defense: 50,
+        speed: 85
+    },
+    rarity: "uncommon",
+    abilities: ["Swarm", "Early Bird"],
+    evolvesFrom: 165
+}, {
+    id: 167,
+    name: "Spinarak",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 60,
+        defense: 40,
+        speed: 30
+    },
+    rarity: "common",
+    abilities: ["Swarm", "Insomnia"],
+    evolvesTo: [168]
+}, {
+    id: 168,
+    name: "Ariados",
+    type1: "Bug",
+    type2: "Poison",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 70,
+        attack: 90,
+        defense: 70,
+        speed: 40
+    },
+    rarity: "uncommon",
+    abilities: ["Swarm", "Insomnia"],
+    evolvesFrom: 167
+}, {
+    id: 169,
+    name: "Crobat",
+    type1: "Poison",
+    type2: "Flying",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 85,
+        attack: 90,
+        defense: 80,
+        speed: 130
+    },
+    rarity: "rare",
+    abilities: ["Inner Focus"],
+    evolvesFrom: 42
+}, {
+    id: 170,
+    name: "Chinchou",
+    type1: "Water",
+    type2: "Electric",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 75,
+        attack: 38,
+        defense: 38,
+        speed: 67
+    },
+    rarity: "common",
+    abilities: ["Volt Absorb", "Illuminate"],
+    evolvesTo: [171]
+}, {
+    id: 171,
+    name: "Lanturn",
+    type1: "Water",
+    type2: "Electric",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 125,
+        attack: 58,
+        defense: 58,
+        speed: 67
+    },
+    rarity: "uncommon",
+    abilities: ["Volt Absorb", "Illuminate"],
+    evolvesFrom: 170
+}, {
+    id: 172,
+    name: "Pichu",
+    type1: "Electric",
+    evolutionTier: 0,
+    baseStats: {
+        hp: 20,
+        attack: 40,
+        defense: 15,
+        speed: 60
+    },
+    rarity: "common",
+    abilities: ["Static"],
+    evolvesTo: [25]
+}, {
+    id: 173,
+    name: "Cleffa",
+    type1: "Fairy",
+    evolutionTier: 0,
+    baseStats: {
+        hp: 50,
+        attack: 25,
+        defense: 28,
+        speed: 15
+    },
+    rarity: "uncommon",
+    abilities: ["Cute Charm", "Magic Guard"],
+    evolvesTo: [35]
+}, {
+    id: 174,
+    name: "Igglybuff",
+    type1: "Normal",
+    type2: "Fairy",
+    evolutionTier: 0,
+    baseStats: {
+        hp: 90,
+        attack: 30,
+        defense: 15,
+        speed: 15
+    },
+    rarity: "common",
+    abilities: ["Cute Charm"],
+    evolvesTo: [39]
+}, {
+    id: 175,
+    name: "Togepi",
+    type1: "Fairy",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 35,
+        attack: 20,
+        defense: 65,
+        speed: 20
+    },
+    rarity: "uncommon",
+    abilities: ["Hustle", "Serene Grace"],
+    evolvesTo: [176]
+}, {
+    id: 176,
+    name: "Togetic",
+    type1: "Fairy",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 55,
+        attack: 40,
+        defense: 85,
+        speed: 40
+    },
+    rarity: "rare",
+    abilities: ["Hustle", "Serene Grace"],
+    evolvesFrom: 175,
+    evolvesTo: [468]
+}, {
+    id: 177,
+    name: "Natu",
+    type1: "Psychic",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 50,
+        defense: 45,
+        speed: 70
+    },
+    rarity: "common",
+    abilities: ["Synchronize", "Early Bird"],
+    evolvesTo: [178]
+}, {
+    id: 178,
+    name: "Xatu",
+    type1: "Psychic",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 65,
+        attack: 75,
+        defense: 70,
+        speed: 95
+    },
+    rarity: "uncommon",
+    abilities: ["Synchronize", "Early Bird"],
+    evolvesFrom: 177
+}, {
+    id: 179,
+    name: "Mareep",
+    type1: "Electric",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 55,
+        attack: 40,
+        defense: 40,
+        speed: 35
+    },
+    rarity: "common",
+    abilities: ["Static"],
+    evolvesTo: [180]
+}, {
+    id: 180,
+    name: "Flaaffy",
+    type1: "Electric",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 70,
+        attack: 55,
+        defense: 55,
+        speed: 45
+    },
+    rarity: "uncommon",
+    abilities: ["Static"],
+    evolvesFrom: 179,
+    evolvesTo: [181]
+}, {
+    id: 181,
+    name: "Ampharos",
+    type1: "Electric",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 90,
+        attack: 75,
+        defense: 85,
+        speed: 55
+    },
+    rarity: "rare",
+    abilities: ["Static"],
+    evolvesFrom: 180
+}, {
+    id: 182,
+    name: "Bellossom",
+    type1: "Grass",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 75,
+        attack: 80,
+        defense: 95,
+        speed: 50
+    },
+    rarity: "rare",
+    abilities: ["Chlorophyll"],
+    evolvesFrom: 44
+}, {
+    id: 252,
+    name: "Treecko",
+    type1: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 40,
+        attack: 45,
+        defense: 35,
+        speed: 70
+    },
+    rarity: "common",
+    abilities: ["Overgrow"],
+    evolvesTo: [253]
+}, {
+    id: 253,
+    name: "Grovyle",
+    type1: "Grass",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 50,
+        attack: 65,
+        defense: 45,
+        speed: 95
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow"],
+    evolvesFrom: 252,
+    evolvesTo: [254]
+}, {
+    id: 254,
+    name: "Sceptile",
+    type1: "Grass",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 70,
+        attack: 85,
+        defense: 65,
+        speed: 120
+    },
+    rarity: "rare",
+    abilities: ["Overgrow"],
+    evolvesFrom: 253
+}, {
+    id: 387,
+    name: "Turtwig",
+    type1: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 55,
+        attack: 68,
+        defense: 64,
+        speed: 31
+    },
+    rarity: "common",
+    abilities: ["Overgrow"],
+    evolvesTo: [388]
+}, {
+    id: 388,
+    name: "Grotle",
+    type1: "Grass",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 75,
+        attack: 89,
+        defense: 85,
+        speed: 36
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow"],
+    evolvesFrom: 387,
+    evolvesTo: [389]
+}, {
+    id: 389,
+    name: "Torterra",
+    type1: "Grass",
+    type2: "Ground",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 95,
+        attack: 109,
+        defense: 105,
+        speed: 56
+    },
+    rarity: "rare",
+    abilities: ["Overgrow"],
+    evolvesFrom: 388
+}, {
+    id: 495,
+    name: "Snivy",
+    type1: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 45,
+        attack: 45,
+        defense: 55,
+        speed: 63
+    },
+    rarity: "common",
+    abilities: ["Overgrow"],
+    evolvesTo: [496]
+}, {
+    id: 496,
+    name: "Servine",
+    type1: "Grass",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 60,
+        attack: 60,
+        defense: 75,
+        speed: 83
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow"],
+    evolvesFrom: 495,
+    evolvesTo: [497]
+}, {
+    id: 497,
+    name: "Serperior",
+    type1: "Grass",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 75,
+        attack: 75,
+        defense: 95,
+        speed: 113
+    },
+    rarity: "rare",
+    abilities: ["Overgrow"],
+    evolvesFrom: 496
+}, {
+    id: 650,
+    name: "Chespin",
+    type1: "Grass",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 56,
+        attack: 61,
+        defense: 65,
+        speed: 38
+    },
+    rarity: "common",
+    abilities: ["Overgrow"],
+    evolvesTo: [651]
+}, {
+    id: 651,
+    name: "Quilladin",
+    type1: "Grass",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 61,
+        attack: 78,
+        defense: 95,
+        speed: 57
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow"],
+    evolvesFrom: 650,
+    evolvesTo: [652]
+}, {
+    id: 652,
+    name: "Chesnaught",
+    type1: "Grass",
+    type2: "Fighting",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 88,
+        attack: 107,
+        defense: 122,
+        speed: 64
+    },
+    rarity: "rare",
+    abilities: ["Overgrow"],
+    evolvesFrom: 651
+}, {
+    id: 722,
+    name: "Rowlet",
+    type1: "Grass",
+    type2: "Flying",
+    evolutionTier: 1,
+    baseStats: {
+        hp: 68,
+        attack: 55,
+        defense: 55,
+        speed: 42
+    },
+    rarity: "common",
+    abilities: ["Overgrow"],
+    evolvesTo: [723]
+}, {
+    id: 723,
+    name: "Dartrix",
+    type1: "Grass",
+    type2: "Flying",
+    evolutionTier: 2,
+    baseStats: {
+        hp: 78,
+        attack: 75,
+        defense: 75,
+        speed: 52
+    },
+    rarity: "uncommon",
+    abilities: ["Overgrow"],
+    evolvesFrom: 722,
+    evolvesTo: [724]
+}, {
+    id: 724,
+    name: "Decidueye",
+    type1: "Grass",
+    type2: "Ghost",
+    evolutionTier: 3,
+    baseStats: {
+        hp: 78,
+        attack: 107,
+        defense: 75,
+        speed: 70
+    },
+    rarity: "rare",
+    abilities: ["Overgrow"],
+    evolvesFrom: 723
+}];
+function o(t) {
+    return s.find(e => e.id === t)
+}
+function n(t) {
+    return s.find(e => e.name === t)
+}
+function r(t) {
+    return s.filter(e => e.evolutionTier === t)
+}
+function l(t) {
+    const e = r(t);
+    return e.length === 0 ? null : e[Math.floor(Math.random() * e.length)]
+}
+function p(t) {
+    const e = o(t);
+    if (!e)
+        return [];
+    const i = [];
+    let a = e;
+    for (; a.evolvesFrom; )
+        a = o(a.evolvesFrom);
+    for (i.push(a.id); a.evolvesTo && a.evolvesTo.length > 0; )
+        a = o(a.evolvesTo[0]),
+        i.push(a.id);
+    return i
+}
+function d() {
+    const t = r(1);
+    return t[Math.floor(Math.random() * t.length)]
+}
+function m(t) {
+    const e = o(t);
+    if (!e || !e.evolvesTo || e.evolvesTo.length === 0)
+        return null;
+    const i = e.evolvesTo[Math.floor(Math.random() * e.evolvesTo.length)];
+    return o(i) || null
+}
+export {p as getEvolutionChain, o as getPokemonById, n as getPokemonByName, r as getPokemonByTier, m as getRandomEvolutionForPokemon, d as getRandomFirstEvolution, l as getRandomPokemonByTier, s as nationalDexPokemon};
